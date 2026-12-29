@@ -20,8 +20,8 @@ https://tvit.leicaflorianrobert.dev/mediaset/tgcom24/stream.m3u8
 #EXTINF:-1 tvg-id="RaiNews24.it" tvg-name="RaiNews24" tvg-logo="https://i.imgur.com/n2u57y3.png" group-title= "News", RaiNews24
 https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
-#EXTINF:-1 tvg-id="SoloCalcio.it" tvg-name="Sportitalia Solocalcio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Sportitalia_2019_Logo.png" group-title= "sport",S.I. SoloCalcio 
-https://edge-001.streamup.eu/sportitalia/sisolocalcio_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="SoloCalcio.it" tvg-name="Sportitalia Solocalcio" tvg-logo="https://i.imgur.com/hu56Ya5.png" group-title= "sport",S.I. SoloCalcio 
+https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SportItalia.it" tvg-name="S.I. Sportitalia" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-title="Sport" , Sportitalia
 https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
@@ -50,8 +50,8 @@ https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/p
 #EXTINF:-1 tvg-id="PlutoTVCinemaItaliano.de" tvg-name="Cinema Italiano" tvg-logo="https://i.imgur.com/w3lUi4t.png" group-title= "Film",Cinema Italiano 
 https://jmp2.uk/plu-608aa7d8359b270007861489.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de@IT" tvg-logo="https://i.imgur.com/LAvRDve.png" group-title="Film",Pluto TV Film Romantici
-https://jmp2.uk/plu-699d87093d5dba980705cca8.m3u8
+#EXTINF:-1 tvg-id="PlutoTVFilmRomantici.de" tvg-name="FilmRomantici" tvg-logo="https://i.imgur.com/LAvRDve.png" group-title="Film",Pluto TV Film Romantici
+https://jmp2.uk/plu-608aa4a4cc92820007b663af.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVFilmCommedia.de" tvg-name="Film Commedia" tvg-logo="https://i.imgur.com/ADNrqKM.png" group-title= "Film", Film Commedia
 https://jmp2.uk/plu-608aa512d67fd900072323db.m3u8
